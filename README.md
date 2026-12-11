@@ -83,7 +83,10 @@ The same pattern continues for the complete 24 rows, the sw matrix has 10 colums
 
 There is an aditional 10bits on the final part of the sw matrix that determines the state of the synapses (6 for the synapses, the other 4 bits are not wired to anything)
 
-![Pinout of ASIC](./Bonding/bonding_diagram.drawio.png "GDS render")
+![Pinout of ASIC](./Bonding/bonding_diagram.drawio.png "bonding diagram of asic")
+
+![Testbench](./Bonding/testbench.png "tesetbench proposal")
+
 
 ## Documentation
 
